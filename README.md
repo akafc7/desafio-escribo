@@ -478,8 +478,6 @@ const { data: order } = await supabase
     .single();
 ````
 
-````
-
 ## Decisões Técnicas
 
 ### 1. Escolha do Supabase
