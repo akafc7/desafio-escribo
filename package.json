@@ -1,0 +1,40 @@
+{
+    "name": "supabase-ecommerce-backend",
+    "version": "1.0.0",
+    "description": "Backend para sistema de e-commerce usando Supabase",
+    "main": "index.js",
+    "scripts": {
+        "dev": "npx supabase start",
+        "stop": "npx supabase stop",
+        "reset": "npx supabase db reset",
+        "status": "npx supabase status",
+        "generate-types": "npx supabase gen types typescript --local > src/types/database.types.ts",
+        "functions:serve": "npx supabase functions serve",
+        "functions:deploy": "npx supabase functions deploy",
+        "lint": "eslint src/**/*.ts",
+        "format": "prettier --write .",
+        "test": "jest",
+        "setup": "npm install && npx supabase start && npx supabase db reset"
+    },
+    "keywords": [
+        "supabase",
+        "ecommerce",
+        "typescript",
+        "backend"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@typescript-eslint/eslint-plugin": "^6.0.0",
+        "@typescript-eslint/parser": "^6.0.0",
+        "eslint": "^8.0.0",
+        "jest": "^29.0.0",
+        "prettier": "^3.0.0",
+        "supabase": "^2.48.3",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.38.0"
+    }
+}
